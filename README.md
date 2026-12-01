@@ -1,4 +1,4 @@
-# # Windows Server File Server & Active Directory Integration
+# Windows Server File Server & Active Directory Integration
 
 ## Project Overview
 
